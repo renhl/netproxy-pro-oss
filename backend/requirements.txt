@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+mitmproxy
+websockets
+sqlalchemy
+pymysql
+pydantic
+pydantic-settings
+python-multipart
+python-dotenv
+aiofiles
+httpx>=0.24.0
+certifi>=2024.8.30
+truststore>=0.10.0
